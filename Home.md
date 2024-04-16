@@ -1,4 +1,4 @@
-# Welcome to the project-group04 wiki>!
+# Silvies Goat Project Database | Group 04 Wiki>!
 
 ## Phases Documents:
 * [Phase IIb](https://github.com/TCNJ-degoodj/project-group04/blob/a424e942369f7a7c5fda764a6b77ac5869cefe4c/docs/Phase%20IIb%20-%20Group%204.pdf)
